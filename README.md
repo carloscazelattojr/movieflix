@@ -1,4 +1,4 @@
-# MoveFlix 
+# MovieFlix 
 
 Projeto Spring para Catálogo de Filmes
 
@@ -9,4 +9,5 @@ Projeto Spring para Catálogo de Filmes
 - PostgreSQL
 - Java 17
 - Spring Framework
+
 
